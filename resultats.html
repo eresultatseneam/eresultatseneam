@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENEAM - Consultation des Résultats</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>ENEAM</h1>
+                <p>École Nationale d'Économie Appliquée et de Management</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="resultats.html">Consulter mes résultats</a></li>
+                    <li><a href="admin-login.html">Espace Administration</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="form-container">
+        <h2>Consultation des Résultats</h2>
+        <p>Veuillez saisir votre numéro matricule et votre filière pour accéder à vos résultats.</p>
+        
+        <form id="result-form">
+            <div class="form-group">
+                <label for="matricule">Numéro Matricule</label>
+                <input type="text" id="matricule" name="matricule" placeholder="Exemple: 10081529" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="filiere">Filière</label>
+                <select id="filiere" name="filiere" required>
+                    <option value="">Sélectionnez votre filière</option>
+                    <option value="IG1/A">IG1/A (Informatique de Gestion)</option>
+                    <option value="IG1/B">IG1/B (Informatique de Gestion)</option>
+                    <option value="EG1/A">EG1/A (Économie et Gestion)</option>
+                    <option value="EG1/B">EG1/B (Économie et Gestion)</option>
+                    <option value="MA1/A">MA1/A (Marketing et Action Commerciale)</option>
+                    <option value="MA1/B">MA1/B (Marketing et Action Commerciale)</option>
+                </select>
+            </div>
+            
+            <button type="submit" class="btn">Consulter mes résultats</button>
+        </form>
+        
+        <div id="results-container">
+            <!-- Les résultats seront affichés ici après soumission -->
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 ENEAM - École Nationale d'Économie Appliquée et de Management</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
